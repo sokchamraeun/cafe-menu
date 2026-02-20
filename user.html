@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile · CafeDash</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="antialiased">
+    <div class="flex min-h-screen">
+        <!-- Sidebar Navigation -->
+        <aside class="w-[280px] bg-white p-6 flex flex-col shadow-lg">
+            <!-- Logo -->
+            <div class="flex items-center gap-3 mb-10">
+                <i class="fas fa-utensils text-4xl text-[#b48c5c]"></i>
+                <span class="text-2xl font-bold text-[#3e2c1b]">CafeDash</span>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav class="flex flex-col gap-1 flex-1">
+                <a href="dashboard.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all">
+                    <i class="fas fa-th-large w-6"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="bills.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all">
+                    <i class="fas fa-receipt w-6"></i>
+                    <span>Bills</span>
+                </a>
+                <a href="home.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all">
+                    <i class="fas fa-home w-6"></i>
+                    <span>Home</span>
+                </a>
+                <a href="inventory.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all">
+                    <i class="fas fa-box w-6"></i>
+                    <span>Inventory</span>
+                </a>
+                <a href="report.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all">
+                    <i class="fas fa-chart-bar w-6"></i>
+                    <span>Report</span>
+                </a>
+                <a href="settings.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all">
+                    <i class="fas fa-cog w-6"></i>
+                    <span>Settings</span>
+                </a>
+                <a href="user.html" class="nav-item flex items-center gap-3 px-4 py-3 rounded-xl text-[#6b5a48] hover:bg-[#f5efe8] hover:text-[#3e2c1b] transition-all active">
+                    <i class="fas fa-user w-6"></i>
+                    <span>User</span>
+                </a>
+            </nav>
+
+            <!-- Newsletter Section -->
+            <div class="mt-6 p-5 bg-gradient-to-br from-[#3e2c1b] to-[#5f4a33] rounded-2xl text-white">
+                <h3 class="text-lg font-bold mb-2">Newsletter</h3>
+                <p class="text-sm opacity-90 mb-4 leading-relaxed">
+                    Join our mailing list to stay in the loop with our newest food releases, drops, tips and tricks and many more.
+                </p>
+                <button class="w-full bg-[#b48c5c] hover:bg-[#9e7a50] text-white font-semibold py-3 px-4 rounded-full transition-all transform hover:scale-105" onclick="showNotification('Thanks for subscribing to our newsletter!')">
+                    Join Now
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-8 overflow-y-auto">
+            <!-- Header -->
+            <header class="flex items-center justify-between mb-8">
+                <h1 class="text-3xl font-bold text-[#3e2c1b]">User Profile</h1>
+                
+                <!-- User Profile -->
+                <div class="w-12 h-12 rounded-full bg-[#3e2c1b] flex items-center justify-center text-white font-bold text-xl">
+                    A
+                </div>
+            </header>
+
+            <!-- Profile Content -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Profile Card -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-xl p-6 shadow-md text-center">
+                        <div class="w-24 h-24 rounded-full bg-[#3e2c1b] mx-auto mb-4 flex items-center justify-center text-white font-bold text-3xl">
+                            A
+                        </div>
+                        <h2 class="text-2xl font-bold text-[#3e2c1b]">Admin User</h2>
+                        <p class="text-[#6b5a48] mb-4">Administrator</p>
+                        <div class="flex justify-center gap-2 mb-6">
+                            <span class="bg-[#f5efe8] px-3 py-1 rounded-full text-sm text-[#3e2c1b]">admin@cafedash.com</span>
+                        </div>
+                        <div class="border-t border-[#f0e9e0] pt-4">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-[#6b5a48]">Member since</span>
+                                <span class="font-semibold text-[#3e2c1b]">Jan 2024</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-[#6b5a48]">Last login</span>
+                                <span class="font-semibold text-[#3e2c1b]">Today 09:30</span>
+                            </div>
+                        </div>
+                        <button class="w-full mt-6 bg-[#3e2c1b] text-white py-3 rounded-lg hover:bg-[#5f4a33] transition-all" onclick="editProfile()">
+                            Edit Profile
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Profile Details -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-xl p-6 shadow-md mb-6">
+                        <h3 class="text-xl font-bold text-[#3e2c1b] mb-6">Personal Information</h3>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-[#6b5a48] mb-2">First Name</label>
+                                <input type="text" value="Admin" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] bg-gray-50" readonly>
+                            </div>
+                            <div>
+                                <label class="block text-[#6b5a48] mb-2">Last Name</label>
+                                <input type="text" value="User" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] bg-gray-50" readonly>
+                            </div>
+                            <div>
+                                <label class="block text-[#6b5a48] mb-2">Email Address</label>
+                                <input type="email" value="admin@cafedash.com" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] bg-gray-50" readonly>
+                            </div>
+                            <div>
+                                <label class="block text-[#6b5a48] mb-2">Phone Number</label>
+                                <input type="tel" value="+1 234 567 890" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] bg-gray-50" readonly>
+                            </div>
+                            <div class="col-span-2">
+                                <label class="block text-[#6b5a48] mb-2">Address</label>
+                                <textarea class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] bg-gray-50" rows="3" readonly>123 Main Street, City, State 12345</textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-6 shadow-md">
+                        <h3 class="text-xl font-bold text-[#3e2c1b] mb-6">Account Settings</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between p-4 bg-[#faf8f5] rounded-lg">
+                                <div>
+                                    <span class="font-medium text-[#3e2c1b]">Change Password</span>
+                                    <p class="text-sm text-[#6b5a48]">Update your password regularly</p>
+                                </div>
+                                <button class="text-[#b48c5c] hover:text-[#3e2c1b]" onclick="changePassword()">
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-[#faf8f5] rounded-lg">
+                                <div>
+                                    <span class="font-medium text-[#3e2c1b]">Two-Factor Authentication</span>
+                                    <p class="text-sm text-[#6b5a48]">Add extra security to your account</p>
+                                </div>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input type="checkbox" class="sr-only peer">
+                                    <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#b48c5c]"></div>
+                                </label>
+                            </div>
+                            <div class="flex items-center justify-between p-4 bg-[#faf8f5] rounded-lg">
+                                <div>
+                                    <span class="font-medium text-[#3e2c1b]">Email Notifications</span>
+                                    <p class="text-sm text-[#6b5a48]">Receive updates about your account</p>
+                                </div>
+                                <label class="relative inline-flex items-center cursor-pointer">
+                                    <input type="checkbox" class="sr-only peer" checked>
+                                    <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#b48c5c]"></div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div id="editProfileModal" class="modal">
+        <div class="modal-content">
+            <h3 class="text-2xl font-bold text-[#3e2c1b] mb-6">Edit Profile</h3>
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">First Name</label>
+                    <input type="text" value="Admin" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">Last Name</label>
+                    <input type="text" value="User" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">Email</label>
+                    <input type="email" value="admin@cafedash.com" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">Phone</label>
+                    <input type="tel" value="+1 234 567 890" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div class="flex gap-3 mt-6">
+                    <button type="submit" class="flex-1 bg-[#3e2c1b] text-white py-3 rounded-xl font-semibold hover:bg-[#5f4a33] transition-all">
+                        Save Changes
+                    </button>
+                    <button type="button" class="flex-1 bg-[#f5efe8] text-[#3e2c1b] py-3 rounded-xl font-semibold hover:bg-[#e0d6cc] transition-all" onclick="closeModal()">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Change Password Modal -->
+    <div id="passwordModal" class="modal">
+        <div class="modal-content">
+            <h3 class="text-2xl font-bold text-[#3e2c1b] mb-6">Change Password</h3>
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">Current Password</label>
+                    <input type="password" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">New Password</label>
+                    <input type="password" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div>
+                    <label class="block text-[#6b5a48] mb-2">Confirm New Password</label>
+                    <input type="password" class="w-full px-4 py-2 rounded-lg border border-[#e0d6cc] focus:outline-none focus:ring-2 focus:ring-[#b48c5c]">
+                </div>
+                <div class="flex gap-3 mt-6">
+                    <button type="submit" class="flex-1 bg-[#3e2c1b] text-white py-3 rounded-xl font-semibold hover:bg-[#5f4a33] transition-all">
+                        Update Password
+                    </button>
+                    <button type="button" class="flex-1 bg-[#f5efe8] text-[#3e2c1b] py-3 rounded-xl font-semibold hover:bg-[#e0d6cc] transition-all" onclick="closeModal()">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification System -->
+    <div id="notification" class="fixed top-5 right-5 px-6 py-3 rounded-lg shadow-lg z-50 hidden transition-all transform translate-x-full"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
