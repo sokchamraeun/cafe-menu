@@ -90,6 +90,21 @@ body {
     color: white;
 }
 
+.status-ready {
+    background: #8b5cf6;
+    color: white;
+}
+
+.status-completed {
+    background: #6b7280;
+    color: white;
+}
+
+.status-cancelled {
+    background: #ef4444;
+    color: white;
+}
+
 /* Stock indicators */
 .stock-indicator {
     width: 10px;
